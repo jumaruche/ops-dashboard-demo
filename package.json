@@ -1,0 +1,11 @@
+{
+  "name": "ops-dashboard-demo",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Amostra de um painel operacional por papel (analista e gestão), com dados fictícios. Sem build e sem dependências.",
+  "scripts": {
+    "start": "node scripts/servir.mjs",
+    "test": "node --test"
+  }
+}

@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Painel operacional (demonstração)</title>
+    <meta name="description" content="Amostra de painel operacional por papel, com dados fictícios." />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <a class="pular" href="#conteudo">Pular para o conteúdo</a>
+    <header class="topo">
+      <div>
+        <p class="marca">Painel operacional</p>
+        <p class="aviso">Demonstração com dados fictícios · hoje é <time id="hoje"></time></p>
+      </div>
+      <div class="papel">
+        <label for="papel">Visão de</label>
+        <select id="papel"></select>
+      </div>
+    </header>
+    <nav class="abas" aria-label="Seções">
+      <a href="#meu-dia">Meu dia</a>
+      <a href="#prazos">Prazos</a>
+      <a href="#funil">Funil</a>
+      <a href="#ordens">Ordens</a>
+    </nav>
+    <main id="conteudo" tabindex="-1"></main>
+    <script type="module" src="src/app.js"></script>
+  </body>
+</html>
